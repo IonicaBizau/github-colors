@@ -15,7 +15,7 @@ Inits the GitHub extensions/colors.
 Gets the color object for the provided language.
 
 #### Params
-- **String** `lang`: The language to get the color for.
+- **String** `lang`: The language to get the color for (case insensitive).
 - **Boolean** `handleOthers`: If `false` and the color is not found `undefined` will be returned. Otherwise a gray color will be returned.
 
 #### Return
