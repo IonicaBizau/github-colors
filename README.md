@@ -95,7 +95,8 @@ console.log(GitHubColors.get("CMake", true));
 
 ## :memo: Documentation
 
-### `init(ext)`
+### `init(ext)` <sup><small><kbd>function</kbd></small></sup>
+
 Inits the GitHub extensions/colors.
 
 #### Params
@@ -104,7 +105,8 @@ Inits the GitHub extensions/colors.
 #### Return
 - **Object** The `extensions` or `colors` object.
 
-### `get(lang, handleOthers)`
+### `get(lang, handleOthers)` <sup><small><kbd>function</kbd></small></sup>
+
 Gets the color object for the provided language.
 
 #### Params
@@ -114,7 +116,8 @@ Gets the color object for the provided language.
 #### Return
 - **Object|undefined** The color that was found.
 
-### `ext(ext, handleOthers)`
+### `ext(ext, handleOthers)` <sup><small><kbd>function</kbd></small></sup>
+
 Get the color object for the provided extension.
 
 #### Params
